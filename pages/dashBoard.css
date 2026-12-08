@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+.body{
+    padding: 50px;
+    background-color: #FAFAF7;
+    height: 100vh;
+}
+
+.your-boards-con {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.your-boards-con h1 {
+    font-size: 30px;
+    font-family: var(--font-heading);
+}
+.your-boards-con p {
+    font-size: 15px;
+    font-family: sans-serif;
+    color: rgb(115, 114, 114);
+    padding-top: 7px;
+}
+
+.create-board-btn {
+    padding: 10px 17px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    border: 0px;
+}
+
+.cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding-top: 20px;
+}
+.board-card{
+    border: 1px solid rgb(230, 230, 230);
+    height: 16vh;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+.card-header:first-child{
+    font-size: 10px;
+}
+.board-card h1{
+    font-size: 20px;
+}
+.board-card p{
+    font-size: 13px;
+    color: gray;
+}
+.group-member-icons{
+    display: flex;
+}
+.icon{
+    background-color: grey;
+    font-size: 10px;
+    padding: 7px;
+    border-radius: 50%;
+    color: white;
+    border: 1px solid white;
+    margin-left: -5px;
+}
+.icon:first-child{
+    margin-left: 0px;
+}
+.updated-time{
+    font-size: 13px;
+    color: grey;
+}
